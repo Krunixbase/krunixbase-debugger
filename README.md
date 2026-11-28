@@ -203,6 +203,19 @@ A deterministic observability layer for the entire Krunixbase Organization.
 
 ---
 
+## Collectors
+
+Krunixbase Debugger currently includes:
+
+- Browser Collector
+- Network Collector
+- Storage Collector
+- Performance Collector
+
+Collectors provide deterministic runtime diagnostics and environment visibility.
+
+---
+
 ## License
 
 MIT License
