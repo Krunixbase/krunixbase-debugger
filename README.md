@@ -77,7 +77,9 @@ krunixbase-debugger
 │
 ├── docs/
 │   ├── architecture/
+│   ├── collectors/
 │   ├── integration/
+│   ├── roadmap/
 │   └── screenshots/
 │
 ├── examples/
