@@ -67,24 +67,88 @@ Supported ecosystem targets:
 
 ```text
 krunixbase-debugger
-│
-├── src/
-│   ├── core/
-│   ├── collectors/
-│   ├── adapters/
-│   ├── hooks/
-│   └── ui/
-│
-├── docs/
-│   ├── architecture/
-│   ├── collectors/
-│   ├── integration/
-│   ├── roadmap/
-│   └── screenshots/
-│
-├── examples/
-├── tests/
-└── .github/
+|
++---.github/
+|   |   PULL_REQUEST_TEMPLATE.md
+|   |
+|   +---ISSUE_TEMPLATE/
+|   |       bug-report.md
+|   |       feature-request.md
+|   |
+|   └── workflows/
+|           ci.yml
+|           security.yml
+|
++---docs/
+|   +---architecture/
+|   |       adapters.md
+|   |       debugger-core.md
+|   |       event-system.md
+|   |       overview.md
+|   |       seedtools.md
+|   |
+|   +---collectors/
+|   |       audio.md
+|   |       browser.md
+|   |       network.md
+|   |       performance.md
+|   |       README.md
+|   |       storage.md
+|   |       websocket.md
+|   |
+|   +---integration/
+|   |       fastapi.md
+|   |       seedtools.md
+|   |       svelte.md
+|   |
+|   +---roadmap/
+|   |       README.md
+|   |       v0.1.x.md
+|   |       v0.2.x.md
+|   |       v0.3.x.md
+|   |       v1.0.0.md
+|   |
+|   └── screenshots/
+|
+|
++---examples/
+|
+|
++---src/
+|   +---adapters/
+|   |       fastapi.js
+|   |       generic.js
+|   |       seedtools.js
+|   |       svelte.js
+|   |
+|   +---collectors/
+|   |       browser.js
+|   |       index.js
+|   |       network.js
+|   |       performance.js
+|   |       storage.js
+|   |
+|   +---core/
+|   |       debugger.js
+|   |       diagnostics.js
+|   |       error-handler.js
+|   |       event-bus.js
+|   |       logger.js
+|   |
+|   +---hooks/
+|   |       audio-monitor.js
+|   |       global-error.js
+|   |       promise-handler.js
+|   |       websocket-monitor.js
+|   |
+|   └── ui/
+|           Debugger.svelte
+|           ErrorPanel.svelte
+|           EventMonitor.svelte
+|
+└── tests
+    └── unit/
+            debugger.test.js
 ```
 
 ---
