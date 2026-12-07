@@ -110,9 +110,7 @@ krunixbase-debugger
 |   |
 |   └── screenshots/
 |
-|
 +---examples/
-|
 |
 +---src/
 |   +---adapters/
