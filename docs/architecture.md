@@ -22,7 +22,7 @@ Responsible for episode creation and lifecycle management.
 
 Files:
 
-- core/agent/episode.rs
+core/agent/episode.rs
 
 Responsibilities:
 
@@ -38,7 +38,7 @@ Responsible for consistency verification.
 
 Files:
 
-- core/audit/
+core/audit/
 
 Responsibilities:
 
@@ -54,7 +54,7 @@ Responsible for secret reconstruction validation.
 
 Files:
 
-- core/shamir/
+core/shamir/
 
 Responsibilities:
 
@@ -70,7 +70,7 @@ Responsible for secure memory cleanup.
 
 Files:
 
-- core/zeroize/
+core/zeroize/
 
 Responsibilities:
 
