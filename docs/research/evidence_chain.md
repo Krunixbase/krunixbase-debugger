@@ -203,6 +203,140 @@ Supporting information should be sufficient for verification without exposing se
 
 ---
 
+# Hash Linking
+
+## Overview
+
+Hash linking is a technique used to create verifiable relationships between records.
+
+Instead of storing records as isolated objects, each record may reference a cryptographic hash of a previous record.
+
+This creates a chain of integrity-preserving relationships.
+
+---
+
+## Concept
+
+A simplified example:
+
+```text
+Record A
+    │
+    ▼
+Hash(A)
+    │
+    ▼
+Record B
+    │
+    ▼
+Hash(B)
+    │
+    ▼
+Record C
+```
+
+Each record contains information that depends on the previous record.
+
+---
+
+## Benefits
+
+Hash linking provides:
+
+- tamper detection
+- traceability
+- integrity verification
+- evidence consistency
+
+Changes made to earlier records can be detected by validating subsequent hashes.
+
+---
+
+## Evidence Chain Application
+
+Within the Krunixbase Ecosystem, hash linking may be applied to:
+
+```text
+Episodes
+Verification Reports
+Audit Reports
+Evidence Records
+Zeroization Reports
+```
+
+---
+
+## Example Structure
+
+```json
+{
+    "record_id": "EV-0003",
+    "previous_hash": "8f7e6c...",
+    "current_hash": "af2c91..."
+}
+```
+
+---
+
+## Verification Process
+
+Verification may follow the sequence:
+
+```text
+Read Record
+        │
+        ▼
+Calculate Hash
+        │
+        ▼
+Compare Stored Hash
+        │
+        ▼
+Validate Chain
+```
+
+If any record has been modified, validation should fail.
+
+---
+
+## Relationship to Deterministic Execution
+
+Hash generation should be deterministic.
+
+Given identical record content:
+
+```text
+same input
+=
+same hash
+```
+
+This property makes hash linking compatible with deterministic verification workflows.
+
+---
+
+## Potential Future Extensions
+
+Future versions may support:
+
+- SHA-256 linking
+- SHA-3 linking
+- Merkle trees
+- signed evidence chains
+- distributed verification
+
+These mechanisms may strengthen long-term auditability and evidence preservation.
+
+---
+
+## Long-Term Vision
+
+Hash linking may become the integrity backbone of the Evidence Chain architecture.
+
+By linking episodes, reports, and verification artifacts together, the system can provide a transparent and reproducible record of how evidence was generated, verified, and preserved over time.
+
+---
+
 # Future Enhancements
 
 Potential future additions:
