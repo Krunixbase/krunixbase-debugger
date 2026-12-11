@@ -88,6 +88,8 @@ Verification outputs may be used by:
 - Digital Signatures
 - Attestation Framework
 
+---
+
 ### Architecture Flow
 ```
 Domain Specification
