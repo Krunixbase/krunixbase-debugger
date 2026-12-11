@@ -26,6 +26,7 @@ Verification activities should provide reproducible results across supported env
 ---
 
 ## Verification Workflow
+
 ```
 Transaction
 ↓
@@ -76,7 +77,7 @@ Future implementations may integrate with:
 
 ---
 
-#### Relationship to Krunixbase Ecosystem
+## Relationship to Krunixbase Ecosystem
 
 This specification contributes to the deterministic verification architecture of the Krunixbase Ecosystem.
 
@@ -90,7 +91,8 @@ Verification outputs may be used by:
 
 ---
 
-### Architecture Flow
+## Architecture Flow
+
 ```
 Domain Specification
 ↓
