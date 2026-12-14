@@ -5,7 +5,6 @@
 ## Purpose
 
 This document defines deterministic methodologies for validating ownership claims associated with cryptocurrency assets.
-
 The objective is to provide reproducible procedures capable of establishing whether a particular entity, address, account, or recovery workflow can demonstrate control over a cryptocurrency asset.
 
 Ownership validation serves as a fundamental component of the Cryptocurrency Verification Domain.
