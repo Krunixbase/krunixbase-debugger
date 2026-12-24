@@ -1,6 +1,6 @@
 export class EventBus {
     constructor() {
-        this.listeners = {};
+        this.listeners = Object.create(null);
     }
 
     on(event, callback) {
