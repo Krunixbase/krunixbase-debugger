@@ -32,7 +32,17 @@ export class EventBus {
     }
 
     emit(event, payload) {
-        (this.listeners[event] || [])
-            .forEach(cb => cb(payload));
+        const callbacks = this.listeners[event] || [];
+
+        callbacks.forEach(callback => {
+            try {
+                callback(payload);
+            } catch (error) {
+               console.error(
+                  '[Krunixbase EventBus] Listener error:',
+                  error
+               );
+            }
+        });
     }
 }
