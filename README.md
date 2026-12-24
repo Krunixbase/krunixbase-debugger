@@ -1,285 +1,145 @@
 # Krunixbase Debugger
 
-Deterministic debugging and observability framework for the Krunixbase Ecosystem.
+**Deterministic debugging, diagnostics, and verification research for the Krunixbase Ecosystem.**
 
-Krunixbase Debugger provides centralized diagnostics, error monitoring, telemetry collection, WebSocket tracing, AudioContext analysis, and integration hooks for modern JavaScript applications.
-
----
+Krunixbase Debugger is an evolving project combining JavaScript runtime diagnostics with research and specifications for reproducible validation, auditing, and evidence management. **The repository is under active development.** Documentation of a framework or domain does not mean that its implementation is complete.
 
 ## Vision
 
-The goal of Krunixbase Debugger is to provide a deterministic debugging layer shared across all Krunixbase projects.
+Build reusable, privacy-conscious debugging and verification foundations that can be integrated into independently maintained Krunixbase projects. The long-term direction combines runtime observability with structured verification artifacts and traceable audit workflows.
 
-Instead of implementing different debugging systems in every repository, projects can use a common observability framework.
+## Project Areas
 
-Supported ecosystem targets:
+### Runtime Debugging
 
-- SeedTools
-- Krunixbase Core
-- Audio Agent
-- Shamir Tools
-- Whisper Streaming
-- FastAPI Pipelines
-- Svelte Applications
-- Web3 Providers
-- Deterministic Security Suite
+The repository contains initial modules for:
 
----
+- JavaScript logging, event handling, and diagnostics
+- Browser error and unhandled promise rejection hooks
+- WebSocket and AudioContext monitoring hooks
+- Browser, network, storage, and performance collectors
+- Generic, SeedTools, Svelte, and FastAPI adapter scaffolding
+- Svelte UI component scaffolding
 
-## Core Features
+These components are at different stages of development and require integration and reliability testing.
 
-### Error Monitoring
+### Verification and Evidence Research
 
-- Global Error Catcher
-- Promise Rejection Handler
-- Stack Trace Collection
-- Exception Tracking
+The documentation explores:
 
-### Runtime Diagnostics
+- Episode and audit records
+- JSON Schema validation and validation reports
+- Canonicalization and timestamp policies
+- Evidence records, references, and hash linking
+- Cryptographic integrity, signatures, and attestations
+- Shamir Secret Sharing and recovery verification
 
-- Browser Diagnostics
-- Storage Diagnostics
-- Network Diagnostics
-- Performance Diagnostics
+The Rust schema-related files are experimental. A complete Rust build configuration is not established by the current repository layout.
 
-### Communication Monitoring
+## Architecture
 
-- WebSocket Monitoring
-- API Request Inspection
-- Event Tracking
+The project separates five concerns:
 
-### Audio Diagnostics
+1. **Collection:** observe runtime events and diagnostic context.
+2. **Validation:** assess record structure and report findings.
+3. **Canonicalization and integrity:** specify reproducible representations and integrity checks.
+4. **Evidence and auditing:** design traceable relationships among verification artifacts.
+5. **Domain integration:** adapt shared verification concepts to specific use cases.
 
-- AudioContext Monitoring
-- Media Device Diagnostics
-- Streaming Diagnostics
+Only some of these concerns have initial code. Others are currently documentation and design work.
 
-### UI Integration
+See also:
 
-- Svelte Components
-- Event Dashboard
-- Error Timeline
-- Diagnostic Panels
-
----
+- docs/architecture/overview.md
+- docs/architecture/debugger-core.md
+- docs/research/evidence_chain.md
 
 ## Repository Structure
 
-```text
-krunixbase-debugger
-|
-+---.github/
-|   |   PULL_REQUEST_TEMPLATE.md
-|   |
-|   +---ISSUE_TEMPLATE/
-|   |       bug-report.md
-|   |       feature-request.md
-|   |
-|   └── workflows/
-|           ci.yml
-|           security.yml
-|
-+---docs/
-|   +---architecture/
-|   |       adapters.md
-|   |       debugger-core.md
-|   |       event-system.md
-|   |       overview.md
-|   |       seedtools.md
-|   |
-|   +---collectors/
-|   |       audio.md
-|   |       browser.md
-|   |       network.md
-|   |       performance.md
-|   |       README.md
-|   |       storage.md
-|   |       websocket.md
-|   |
-|   +---integration/
-|   |       fastapi.md
-|   |       seedtools.md
-|   |       svelte.md
-|   |
-|   +---roadmap/
-|   |       README.md
-|   |       v0.1.x.md
-|   |       v0.2.x.md
-|   |       v0.3.x.md
-|   |       v1.0.0.md
-|   |
-|   └── screenshots/
-|
-+---examples/
-|
-+---src/
-|   +---adapters/
-|   |       fastapi.js
-|   |       generic.js
-|   |       seedtools.js
-|   |       svelte.js
-|   |
-|   +---collectors/
-|   |       browser.js
-|   |       index.js
-|   |       network.js
-|   |       performance.js
-|   |       storage.js
-|   |
-|   +---core/
-|   |       debugger.js
-|   |       diagnostics.js
-|   |       error-handler.js
-|   |       event-bus.js
-|   |       logger.js
-|   |
-|   +---hooks/
-|   |       audio-monitor.js
-|   |       global-error.js
-|   |       promise-handler.js
-|   |       websocket-monitor.js
-|   |
-|   └── ui/
-|           Debugger.svelte
-|           ErrorPanel.svelte
-|           EventMonitor.svelte
-|
-└── tests
-    └── unit/
-            debugger.test.js
-```
+| Location                     | Purpose                                                           |
+| ---------------------------- | ----------------------------------------------------------------- |
+| `src/core/`                  | JavaScript debugging utilities and experimental Rust schema files |
+| `src/hooks/`                 | Runtime error, promise, WebSocket, and audio hooks                |
+| `src/collectors/`            | Browser and runtime diagnostic collectors                         |
+| `src/adapters/`              | Integration scaffolding                                           |
+| `src/ui/`                    | Svelte UI component scaffolding                                   |
+| `docs/architecture/`         | Architecture descriptions                                         |
+| `docs/collectors/`           | Collector documentation                                           |
+| `docs/specifications/`       | Record and verification format specifications                     |
+| `docs/research/`             | Determinism, cryptography, evidence, and audit research           |
+| `docs/domains/`              | Domain-specific research and documentation                        |
+| `docs/integration/`          | Integration guides and plans                                      |
+| `docs/environment-profiles/` | Tooling and compatibility guidance                                |
+| `docs/roadmap/`              | Development milestones and proposals                              |
+| `docs/checklists/`           | Publication review procedures                                     |
+| `tests/`                     | JavaScript tests and experimental Rust test files                 |
+| `.github/`                   | Contribution templates and CI workflows                           |
 
----
+## Domain Documentation
 
-## Architecture Layers
+Research and planned verification use cases are organized into:
 
-### Core Layer
+- docs/domains/cryptocurrency/README.md
+- docs/domains/smart-contracts/README.md
+- docs/domains/wallets/README.md
+- docs/domains/custody/README.md
+- docs/domains/defi/README.md
+- docs/domains/nft/README.md
 
-Responsible for deterministic error collection and logging.
+These directories describe intended verification workflows, not completed domain analyzers.
 
-Components:
+## Getting Started
 
-- debugger.js
-- logger.js
-- diagnostics.js
-- error-handler.js
-- event-bus.js
-
-### Monitoring Layer
-
-Responsible for runtime observation.
-
-Components:
-
-- WebSocket Monitor
-- AudioContext Monitor
-- Promise Monitor
-- Network Tracker
-- Performance Tracker
-
-### Integration Layer
-
-Adapters for ecosystem projects.
-
-Components:
-
-- SeedTools Adapter
-- FastAPI Adapter
-- Svelte Adapter
-- Generic Adapter
-
-### UI Layer
-
-Visual debugging interface.
-
-Components:
-
-- Debugger.svelte
-- ErrorPanel.svelte
-- EventMonitor.svelte
-- NetworkPanel.svelte
-- AudioPanel.svelte
-
----
-
-## Installation
+Clone the repository:
 
 ```bash
-npm install krunixbase-debugger
+git clone https://github.com/Krunixbase/krunixbase-debugger.git
+cd krunixbase-debugger
 ```
 
----
+The repository currently contains an ES module `package.json` and local JavaScript sources. It does **not** declare `test` or `build` npm scripts in the published package manifest. Do not assume the package has been published to the npm registry.
 
-## Example
+### Local API Example (illustrative)
 
 ```javascript
-import { Debugger } from 'krunixbase-debugger';
+import { Debugger } from './src/core/debugger.js';
 
 const debuggerInstance = new Debugger();
-
-debuggerInstance.log(
-    'info',
-    'Application started'
-);
+debuggerInstance.log('info', 'Application started');
+console.log(debuggerInstance.getLogs());
 ```
 
----
+**Known issue:** The currently published `src/core/debugger.js` contains an invalid `console` invocation in `log()`. Fix and test this before relying on the example or treating the module as production-ready.
+
+Rust source and test files require a verified Cargo manifest and module wiring before Rust build or test commands can be treated as supported.
 
 ## Development Status
 
-Current Stage:
+| Area                                                               | Status                                     |
+| ------------------------------------------------------------------ | ------------------------------------------ |
+| JavaScript debugger and collectors                                 | Initial implementation; testing needed     |
+| Hooks, adapters, and Svelte UI                                     | Early-stage scaffolding                    |
+| Architecture and research documentation                            | Active development                         |
+| JSON Schema / Rust validation                                      | Experimental; build integration unverified |
+| Canonicalization, evidence chains, attestations, signatures        | Planned or specification-stage             |
+| Cryptocurrency, smart contract, wallet, custody, DeFi, NFT domains | Documentation and research stage           |
 
-- Architecture Design
-- Module Bootstrap
-- Core Layer Development
+See the docs/roadmap/README.md for proposed milestones.
 
-Planned:
+## Security and Privacy
 
-- Telemetry Engine
-- Error Timeline
-- Diagnostic Dashboard
-- Cross-project Integration
+Runtime diagnostics and evidence records must not expose seed phrases, private keys, credentials, authentication tokens, or other secrets. Verification and integrity claims should be supported by tests and independent review before operational use.
 
----
+For reporting guidance, see [SECURITY.md](SECURITY.md).
 
-## Long-Term Objective
+## Publication and Contributions
 
-```text
-Krunixbase Ecosystem
-│
-├── SeedTools
-├── Krunixbase Core
-├── Audio Agent
-├── Whisper Streaming
-├── Shamir Tools
-│
-└── Krunixbase Debugger
-    │
-    ├── Error Collection
-    ├── Monitoring
-    ├── Diagnostics
-    ├── Telemetry
-    ├── Logging
-    └── Recovery Reports
-```
+Before publishing changes, consult the docs/checklists/publication-checklist.md. Some Rust and dependency-audit checks in the existing checklist are conditional on tooling that is not present in the current repository structure.
 
-A deterministic observability layer for the entire Krunixbase Organization.
-
----
-
-## Collectors
-
-Krunixbase Debugger currently includes:
-
-- Browser Collector
-- Network Collector
-- Storage Collector
-- Performance Collector
-
-Collectors provide deterministic runtime diagnostics and environment visibility.
-
----
+See [CONTRIBUTING.md](CONTRIBUTING.md),
+CODE_OF_CONDUCT.md,
+and [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-MIT License
+See LICENSE for the MIT license.
