@@ -24,11 +24,14 @@ Responsibilities:
 
 Provides logging methods.
 
-Supported levels:
+Currently implemented levels:
 
 - info
 - warn
 - error
+
+Planned extension:
+
 - debug
 
 ---
