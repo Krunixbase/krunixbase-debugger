@@ -4,6 +4,10 @@ export class EventBus {
     }
 
     on(event, callback) {
+        if (typeof callback !== 'function') {
+            throw new TypeError('Callback must be a function');
+        }
+
         if (!this.listeners[event]) {
             this.listeners[event] = [];
         }
