@@ -1,8 +1,14 @@
 export function collectDiagnostics() {
+    const nav = typeof navigator !== 'undefined'
+        ? navigator
+        : null;
+
     return {
-        userAgent: navigator.userAgent,
-        language: navigator.language,
-        online: navigator.onLine,
+        userAgent: nav?.userAgent ?? 'unknown',
+        language: nav?.language ?? 'unknown',
+        online: typeof nav?.onLine === 'boolean'
+            ? nav.onLine
+            : null,
         timestamp: Date.now()
     };
 }
