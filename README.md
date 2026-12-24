@@ -124,13 +124,13 @@ Rust source and test files require a verified Cargo manifest and module wiring b
 | Canonicalization, evidence chains, attestations, signatures        | Planned or specification-stage             |
 | Cryptocurrency, smart contract, wallet, custody, DeFi, NFT domains | Documentation and research stage           |
 
-- [Roadmap](docs/roadmap/README.md) - See the for proposed milestones.
+See the [Roadmap](docs/roadmap/README.md) for proposed milestones.
 
 ## 🛡️ Security and Privacy
 
 Runtime diagnostics and evidence records must not expose seed phrases, private keys, credentials, authentication tokens, or other secrets. Verification and integrity claims should be supported by tests and independent review before operational use.
 
- For reporting guidance, see - [SECURITY](SECURITY.md)
+ For reporting guidance, see [SECURITY](SECURITY.md). 
 
 
 ## 🤝 Publication and Contributions
