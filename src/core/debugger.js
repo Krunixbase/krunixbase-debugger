@@ -10,8 +10,7 @@ export class Debugger {
             message
         });
 
-        console`[Krunixbase Debugger] ${message}`
-        ;
+        console.log(`[Krunixbase Debugger] ${message}`);
     }
 
     getLogs() {
