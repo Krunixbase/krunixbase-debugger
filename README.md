@@ -50,9 +50,9 @@ Only some of these concerns have initial code. Others are currently documentatio
 
 See also:
 
-- docs/architecture/overview.md
-- docs/architecture/debugger-core.md
-- docs/research/evidence_chain.md
+- [Architecture Overview](docs/architecture/overview.md) 
+- [Debugger Core](docs/architecture/debugger-core.md) 
+- [Evidence Chain Research](docs/research/evidence_chain.md) 
 
 ## Repository Structure
 
