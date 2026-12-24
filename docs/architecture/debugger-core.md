@@ -36,6 +36,20 @@ Planned extension:
 
 ---
 
+### Logger and Debugger Responsibilities
+
+The Logger module provides lightweight console output helpers.
+
+The Debugger module validates log entries, stores diagnostic
+records, and exposes them through its public interface.
+
+Both modules currently operate independently.
+
+Direct integration between Logger and Debugger is not required
+by the current Core implementation.
+
+---
+
 ### diagnostics.js
 
 Collects runtime information.
