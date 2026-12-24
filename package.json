@@ -4,5 +4,8 @@
   "description": "Deterministic Debugger for Krunixbase Ecosystem",
   "type": "module",
   "main": "src/core/debugger.js",
+  "scripts": {
+    "test": "node --test tests/unit/*.test.js"
+  },
   "license": "MIT"
 }
