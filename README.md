@@ -79,12 +79,12 @@ See also:
 
 Research and planned verification use cases are organized into:
 
-- docs/domains/cryptocurrency/README.md
-- docs/domains/smart-contracts/README.md
-- docs/domains/wallets/README.md
-- docs/domains/custody/README.md
-- docs/domains/defi/README.md
-- docs/domains/nft/README.md
+- [Cryptocurrency](docs/domains/cryptocurrency/README.md)
+- [Smart Contracts](docs/domains/smart-contracts/README.md)
+- [Wallets](docs/domains/wallets/README.md)
+- [Custody](docs/domains/custody/README.md)
+- [DeFi](docs/domains/defi/README.md)
+- [NFT](docs/domains/nft/README.md)
 
 These directories describe intended verification workflows, not completed domain analyzers.
 
@@ -124,21 +124,21 @@ Rust source and test files require a verified Cargo manifest and module wiring b
 | Canonicalization, evidence chains, attestations, signatures        | Planned or specification-stage             |
 | Cryptocurrency, smart contract, wallet, custody, DeFi, NFT domains | Documentation and research stage           |
 
-See the docs/roadmap/README.md for proposed milestones.
+See the [Roadmap](docs/roadmap/README.md) for proposed milestones.
 
 ## Security and Privacy
 
 Runtime diagnostics and evidence records must not expose seed phrases, private keys, credentials, authentication tokens, or other secrets. Verification and integrity claims should be supported by tests and independent review before operational use.
 
-For reporting guidance, see [SECURITY.md](SECURITY.md).
+For reporting guidance, see [SECURITY](SECURITY.md).
 
 ## Publication and Contributions
 
 Before publishing changes, consult the docs/checklists/publication-checklist.md. Some Rust and dependency-audit checks in the existing checklist are conditional on tooling that is not present in the current repository structure.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md),
-CODE_OF_CONDUCT.md,
-and [CHANGELOG.md](CHANGELOG.md).
+See [CONTRIBUTING](CONTRIBUTING.md),
+[CODE OF CONDUCT](CODE_OF_CONDUCT.md),
+and [CHANGELOG](CHANGELOG.md).
 
 ## License
 
