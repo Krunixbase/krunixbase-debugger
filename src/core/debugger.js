@@ -14,6 +14,6 @@ export class Debugger {
     }
 
     getLogs() {
-        return this.logs;
+        return this.logs.map(entry => ({ ...entry }));
     }
 }
