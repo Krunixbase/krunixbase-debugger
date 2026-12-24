@@ -1,4 +1,4 @@
-# 🐛 Krunixbase Debugger
+# Krunixbase Debugger
 
 **Deterministic debugging, diagnostics, and verification research for the Krunixbase Ecosystem.**
 
@@ -124,21 +124,22 @@ Rust source and test files require a verified Cargo manifest and module wiring b
 | Canonicalization, evidence chains, attestations, signatures        | Planned or specification-stage             |
 | Cryptocurrency, smart contract, wallet, custody, DeFi, NFT domains | Documentation and research stage           |
 
-See the [Roadmap](docs/roadmap/README.md) for proposed milestones.
+- [Roadmap](docs/roadmap/README.md) - See the for proposed milestones.
 
 ## 🛡️ Security and Privacy
 
 Runtime diagnostics and evidence records must not expose seed phrases, private keys, credentials, authentication tokens, or other secrets. Verification and integrity claims should be supported by tests and independent review before operational use.
 
-For reporting guidance, see [SECURITY](SECURITY.md).
+ For reporting guidance, see - [SECURITY](SECURITY.md)
+
 
 ## 🤝 Publication and Contributions
 
 Before publishing changes, consult the docs/checklists/publication-checklist.md. Some Rust and dependency-audit checks in the existing checklist are conditional on tooling that is not present in the current repository structure.
 
-See [CONTRIBUTING](CONTRIBUTING.md),
-[CODE OF CONDUCT](CODE_OF_CONDUCT.md),
-and [CHANGELOG](CHANGELOG.md).
+- [CONTRIBUTING](CONTRIBUTING.md)
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CHANGELOG](CHANGELOG.md)
 
 ## 📄 License
 
