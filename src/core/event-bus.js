@@ -15,6 +15,22 @@ export class EventBus {
         this.listeners[event].push(callback);
     }
 
+    off(event, callback) {
+        const callbacks = this.listeners[event];
+
+        if (!callbacks) {
+            return;
+        }
+
+        this.listeners[event] = callbacks.filter(
+            registered => registered !== callback
+        );
+
+        if (this.listeners[event].length === 0) {
+            delete this.listeners[event];
+        }
+    }
+
     emit(event, payload) {
         (this.listeners[event] || [])
             .forEach(cb => cb(payload));
